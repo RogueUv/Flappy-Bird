@@ -1,4 +1,4 @@
-# 🐦 Flappy Bird
+# Flappy Bird
 
 A 2D arcade-style game inspired by the classic **Flappy Bird**, developed using **Unity** and **C#**.
 
